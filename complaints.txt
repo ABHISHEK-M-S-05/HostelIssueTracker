@@ -1,0 +1,9 @@
+1,14,11,plumbing,tap leak in bathroom,resolved,High,staff1
+2,13,11,plumbing,tsp leak,Pending,High,staff3
+3,123,3,plumbing,tap leaking,Pending,High,staff2
+4,01,12,electrical,bulb not working,resolved,Low,staff1
+5,12,11,2,tap leak,Pending,High,staff1
+6,14,11,cleaning,smell do to a dead rat,in progress,Low,staff1
+7,14,1,ctricallee,bulb burst,resolved,Low,staff1
+8,14,2,electrical,bulb burst,Pending,Low,staff3
+9,12,11,cleaning,the curtains in the room smell bad,Pending,Low,staff2
